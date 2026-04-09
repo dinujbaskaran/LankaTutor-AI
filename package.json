@@ -1,0 +1,27 @@
+{
+  "name": "audio-orb",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@google/genai": "^1.15.0",
+    "@lit/context": "^1.1.5",
+    "@tailwindcss/vite": "^4.2.2",
+    "katex": "^0.16.45",
+    "lit": "^3.3.0",
+    "marked": "^18.0.0",
+    "tailwindcss": "^4.2.2",
+    "three": "^0.176.0"
+  },
+  "devDependencies": {
+    "@types/katex": "^0.16.8",
+    "@types/node": "^22.14.0",
+    "typescript": "~5.8.2",
+    "vite": "^6.2.0"
+  }
+}
